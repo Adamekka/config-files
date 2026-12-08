@@ -194,6 +194,8 @@
 --wrapreturntype if-multiline
 --wrapconditions before-first
 --wraptypealiases before-first
+--wrap-generic-requirements before-first
+--wrap-where-clause if-multiline
 --wrapeffects if-multiline
 --enable wrapAttributes
 --funcattributes prev-line
